@@ -1459,7 +1459,8 @@
       "papd_scchc-sfabad",
       "papd_scchc-tkmbc",
       "papd_scchc-tsbdc",
-      "papd_scchc-wddc""papd_scchc-wdlc",
+      "papd_scchc-wddc",
+      "papd_scchc-wdlc",
       "papd_scchc-wfdc",
       "papd_scchc-whbdc",
       "papd_scchc-wrbdc",
@@ -1510,7 +1511,7 @@
       "papd_swfis-molombww",
       "papd_wbsunind",
       "papd_willtech",
-      "papd_wivp-gazett",
+      "papd_wivp-gazett"
     ],
     "schematron_filter": "validations/ingest_oai_validation.sch",
     "schematron_report": "validations/padigital_missing_thumbnailURL.sch",
