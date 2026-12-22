@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "7eeaa61eeacb1b24d374dfdcabe21ec487c0614871d25e804c79df32353ecff0"
+            "sha256": "aa9d9ba01038c03d1f695cfebd37d8b02cb92e20f4427a8fb691b5f0f8364ee4"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -385,12 +385,12 @@
         },
         "apache-airflow-providers-ssh": {
             "hashes": [
-                "sha256:93b71c24ace15d618f1621b175d4c362797658d024d528fe00973b8c3d24bea7",
-                "sha256:9423b277044f341fa4d55240900a66151ea49fa3c28cd95b4b8a9be6e9243d7d"
+                "sha256:53b2f654ba507057031579a0789f449b76d955c444531fc19b27630a22b028df",
+                "sha256:b5f676c71014663cde219a301bb6b5a1467eb370c2771794ea49f6b5eb36ac5d"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.11'",
-            "version": "==7.0.3"
+            "version": "==7.0.0"
         },
         "apache-airflow-providers-standard": {
             "hashes": [
