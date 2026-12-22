@@ -1,5 +1,5 @@
 aiobotocore==3.9.1
-apache-airflow-providers-amazon==9.36.0
+apache-airflow-providers-amazon==9.42.0
 apache-airflow-providers-fab==3.9.0
 apache-airflow-providers-sftp==6.0.1
 apache-airflow-providers-slack==9.10.2
